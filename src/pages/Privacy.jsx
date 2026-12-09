@@ -4,7 +4,7 @@ import { brand, contact, analytics, SITE_URL } from '../data/site.js'
 
 // Linked from the footer only. Describe what the site really does: keep it in step with
 // src/analytics.jsx and the `analytics` IDs in site.js.
-const UPDATED = '22 November 2026'
+const UPDATED = '9 December 2026'
 
 export default function Privacy() {
   const site = SITE_URL.replace('https://', '')

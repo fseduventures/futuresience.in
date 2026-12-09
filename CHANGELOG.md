@@ -5,6 +5,12 @@ Unreleased section into the next version and uses it as the GitHub Release notes
 
 ## [Unreleased]
 
+### Added
+- Meta Pixel (ID 1583503993535298) on every page: page views, plus `Contact` for phone, WhatsApp, email and enquiry-form leads and `BrochureDownload` for brochure downloads.
+
+### Changed
+- Privacy page: mentions the Meta Pixel and Meta as a processor; last updated 9 December 2026.
+
 ## [7.0.0] - 2026-11-28
 
 ### Changed

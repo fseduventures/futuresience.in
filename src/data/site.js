@@ -29,7 +29,7 @@ export const contact = {
 // ga4: Google Analytics "Measurement ID" (G-XXXXXXXXXX); metaPixel: Meta Pixel / Dataset ID (digits only)
 export const analytics = {
   ga4: 'G-6C9RV8YZ4W',
-  metaPixel: '',
+  metaPixel: '1583503993535298',
 }
 
 export const branches = [
