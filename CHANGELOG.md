@@ -5,6 +5,8 @@ Unreleased section into the next version and uses it as the GitHub Release notes
 
 ## [Unreleased]
 
+## [7.1.0] - 2026-12-09
+
 ### Added
 - Meta Pixel (ID 1583503993535298) on every page: page views, plus `Contact` for phone, WhatsApp, email and enquiry-form leads and `BrochureDownload` for brochure downloads.
 
